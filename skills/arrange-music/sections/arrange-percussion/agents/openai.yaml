@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arrange Percussion"
+  short_description: "Write for percussion ensembles or mixed groups"
+  default_prompt: "Use $arrange-percussion to write the percussion parts for this ensemble and check the players, setup and balance."

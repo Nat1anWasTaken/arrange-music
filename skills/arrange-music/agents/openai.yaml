@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arrange Music"
+  short_description: "Arrange recordings and scores for live musicians"
+  default_prompt: "Use $arrange-music to turn this recording into a playable arrangement for my ensemble, then check the score, parts and balance."
