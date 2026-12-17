@@ -1,14 +1,14 @@
 ---
 name: arrange-percussion
-description: Write or revise playable percussion ensemble music or the percussion section in a larger arrangement. Use for keyboard percussion, drum kit, timpani, auxiliary parts, setup, hand and foot allocation, resonance and live balance.
+description: Orchestrate or revise music for percussion ensembles and percussion sections in larger groups. Use for keyboard percussion, timpani, auxiliary instruments, shared stations, player changes, resonance and live balance.
 ---
 
 # Arrange percussion
 
-Use the [parent arrangement workflow](../../SKILL.md) for source reading, form, balance and delivery. If entering directly, read it once and return here. When already working from a parent plan, keep that plan. Read only the applicable instrument notes.
+For a drum sheet or kit part alone, go directly to [Arrange drums](../arrange-drums/SKILL.md). For ensemble and section work, use the [parent arrangement workflow](../../SKILL.md) for source reading, form, balance and delivery. If entering directly, read it once and return here. When already working from a parent plan, keep that plan. Read only the applicable instrument notes.
 
 - [Keyboard percussion](references/keyboards.md) for ranges, mallets, rolls, voicings and pedal.
-- [Drum kit and auxiliary percussion](references/kit-and-auxiliaries.md) for limb assignment, chart conventions, changes and mixed groups.
+- [Auxiliary percussion](references/auxiliaries.md) for setup, implements, damping and changes.
 - [Timpani](references/timpani.md) for pitch selection, tuning time and releases.
 
 ## Decide what percussion owns
@@ -17,7 +17,7 @@ Use the [parent arrangement workflow](../../SKILL.md) for source reading, form, 
 
 **Section of a mixed ensemble.** Start by reading or hearing the bass, comping, lead and ensemble figures together. Identify the required pulse or color, feel, accents to set up, figures to leave alone, cue source, cutoff and space for improvisation. Respect parts and players already assigned elsewhere. Use a clear groove indication, slashes, cues or exact notes according to the players' idiom and the required precision. Preserve the song's accents when changing feel.
 
-For example, under a saxophone melody with walking bass and piano, one drummer might sustain a swinging ride pattern, close the hats on 2 and 4, and set up a brass anticipation without covering the sax pickup. Indicate the brass rhythm as a cue and specify only the required drum response. Under a straight funk figure, coordinate selected kick attacks with bass syncopations and preserve the backbeat instead. The host chart determines which. Adding a mallet bass or chord pad would require a separate arranging purpose and an available player.
+**When the roster includes kit**, give [Arrange drums](../arrange-drums/SKILL.md) the groove, essential ensemble figures, available equipment and the player's other duties. Check the result with the other stations. For example, if the drummer changes to a shaker, allow time to set down sticks and pick them back up. Decide who keeps time through the change or whether the arrangement calls for a gap.
 
 ## Assign the people
 

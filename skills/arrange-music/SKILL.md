@@ -1,6 +1,6 @@
 ---
 name: arrange-music
-description: Arrange, orchestrate or revise music for live players from recordings, stems, MIDI, charts or scores. Use for transcription in service of an arrangement, harmonic reconstruction, melody distribution, ensemble balance, playability, rehearsal parts and checking a score against the original audio. Includes percussion ensemble and mixed-ensemble percussion writing.
+description: Arrange, orchestrate or revise music for live players from recordings, stems, MIDI, charts or scores. Use for transcription, harmonic reconstruction, melody distribution, ensemble balance, playability, rehearsal parts and checking a score against audio. Includes percussion ensembles, individual sections and standalone drum sheets.
 ---
 
 # Arrange music
@@ -9,7 +9,9 @@ The test is what a listener can follow and what the musicians can reliably play 
 
 ## Choose the scope
 
-Identify the source version, intended sound, fixed players and doubles, level, equipment, venue or amplification, duration, requested files and existing notation workflow. Read relevant project materials and recent feedback before choosing defaults. Infer routine details where reasonable. Ask only about consequential gaps that the materials cannot resolve.
+**Drum kit only.** For a drum sheet, groove, kit part or change to the drummer's difficulty, go directly to [Arrange drums](sections/arrange-drums/SKILL.md). Keep the recording or host chart as context. Skip ensemble planning and deliver just the requested work.
+
+For an arrangement, identify the source version, intended sound, fixed players and doubles, level, equipment, venue or amplification, duration, requested files and existing notation workflow. Read relevant project materials and recent feedback before choosing defaults. Infer routine details where reasonable. Ask only about consequential gaps that the materials cannot resolve.
 
 - **New work** — cover the requested form, including pickups, transitions, repeats and ending. A test passage can guide the writing. Finish the requested work.
 - **Revision** — preserve the working edition and user edits. Locate the issue in bars and seconds, compare earlier versions if relevant, and protect accepted material. Recheck each affected return in context.
@@ -22,7 +24,8 @@ Load only the guidance that applies.
 | Audio, stems, conflicting charts or a missing line | [Reconstruct the recording](references/from-recording.md) |
 | Planning lines, voicings, texture, development or reductions | [Write the arrangement](references/writing.md) |
 | A buried lead, weak chorus, recurring dip, heavy backing or export discrepancy | [Check balance and energy](references/balance.md) |
-| Percussion carries the piece or appears in a larger group | [Percussion sub-skill](sections/arrange-percussion/SKILL.md). Choose whole ensemble or section before assigning jobs. |
+| Drum kit in a band, orchestra or percussion group | [Arrange drums](sections/arrange-drums/SKILL.md) for groove, kit writing, player level and chart conventions |
+| Percussion ensemble or percussion section in a larger group | [Arrange percussion](sections/arrange-percussion/SKILL.md) for orchestration, player assignments, stations and changes |
 | Engraving, MuseScore, parts, rendering or delivery | [Prepare and verify the performance materials](references/score-and-parts.md) |
 | A worked diagnosis of a recurring chorus problem | [What changed in The Flash](references/flash-study.md) |
 
@@ -49,7 +52,7 @@ Read the relevant sub-skill in that context. Bring back playable parts, entrance
 
 Keep ensemble style and instrumental technique in separate places. When extending this skill, put whole-group conventions under `ensembles/<name>/` and reusable instrument writing under `sections/<name>/`. Link the new entry from the table, load only the relevant sections and keep the brief above all defaults. Resolve links relative to the file containing them.
 
-For example, a big-band guide can set the swing feel, saxophone lead, walking bass, piano comping and brass hits, then use the percussion sub-skill in section mode. Leave the walking line with the bassist unless there is a specific doubling effect. A percussion ensemble may instead need to supply that whole bass line itself.
+For example, a big-band guide can set the swing feel, saxophone lead, walking bass, piano comping and brass hits, then use Arrange drums for the kit chart. Leave the walking line with the bassist unless there is a specific doubling effect. A percussion ensemble may need to supply that whole bass line itself. When it includes kit, use Arrange percussion to assign roles and equipment, then Arrange drums for that player's part. Check any doubles across both assignments.
 
 ## Hand off
 
