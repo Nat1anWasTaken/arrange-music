@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arrange Drums"
+  short_description: "Transcribe drum sheets and shape playable kit grooves"
+  default_prompt: "Use $arrange-drums to make a drum sheet from this recording for one drummer and check the groove, sticking and pedal work at tempo."
